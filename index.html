@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Café Aurora — cafeteria artesanal com grãos selecionados de pequenos produtores. Torra fresca e entrega no mesmo dia." />
+  <meta name="theme-color" content="#fbf7f0" />
+  <title>Café Aurora — Torra artesanal de Minas Gerais</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="topbar">
+    <p>Frete grátis acima de R$ 120 · Torra às terças e quintas</p>
+  </div>
+
+  <header class="site-header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="Café Aurora — início">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <ellipse cx="16" cy="16" rx="10" ry="13" fill="#5b3a22" transform="rotate(-24 16 16)" />
+          <path d="M16 6c-3 6-3 14 0 20" stroke="#fbf7f0" stroke-width="1.6" fill="none" stroke-linecap="round" />
+        </svg>
+        <span class="brand__name">Café Aurora</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Abrir menu"
+      >
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#produtos">Cafés</a></li>
+          <li><a class="nav__link" href="#sobre">Nossa história</a></li>
+          <li><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contato">Comprar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Torra artesanal · Minas Gerais</p>
+          <h1 class="hero__title">Café que acorda devagar, <em>do jeito certo</em>.</h1>
+          <p class="hero__text">
+            Grãos de pequenos produtores, torrados em lotes pequenos e enviados
+            no mesmo dia. Sem pressa, sem mistura, sem atalho.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#produtos">Conhecer os cafés</a>
+            <a class="btn btn--ghost" href="#sobre">Nossa história</a>
+          </div>
+
+          <dl class="hero__stats">
+            <div>
+              <dt>3</dt>
+              <dd>torras autorais</dd>
+            </div>
+            <div>
+              <dt>12</dt>
+              <dd>produtores parceiros</dd>
+            </div>
+            <div>
+              <dt>48h</dt>
+              <dd>da torra à sua porta</dd>
+            </div>
+          </dl>
+
+          <p class="hero__disclaimer">
+            Projeto de portfólio — Café Aurora é uma marca fictícia.
+          </p>
+        </div>
+
+        <div class="hero__visual">
+          <img
+            src="assets/photos/hero.jpg"
+            alt="Leite sendo despejado em uma xícara de café, formando desenho de latte art"
+            width="1024"
+            height="1024"
+          />
+          <div class="hero__badge">
+            <span class="hero__badge-label">Torra da semana</span>
+            <strong>Média · Chocolate</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="container strip__inner">
+        <p class="strip__item">Grãos 100% arábica</p>
+        <p class="strip__item">Torra fresca toda semana</p>
+        <p class="strip__item">Entrega no mesmo dia</p>
+        <p class="strip__item">Embalagem compostável</p>
+      </div>
+    </div>
+
+    <section class="section" id="produtos" aria-labelledby="produtos-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">A vitrine</p>
+            <h2 class="section__title" id="produtos-title">Três torras, três momentos do dia</h2>
+          </div>
+          <p class="section__lead">
+            Cada lote é provado antes de sair. Se não passar no nosso teste de xícara,
+            não chega até você.
+          </p>
+        </div>
+
+        <ul class="cards">
+          <li class="card">
+            <div class="card__media">
+              <span class="card__tag">Torra clara</span>
+              <img src="assets/photos/torra-clara.jpg" alt="Grãos de café de torra clara" width="1024" height="768" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Torra Clara</h3>
+              <p class="card__text">Notas cítricas, corpo leve e final limpo. Para a primeira xícara do dia.</p>
+              <div class="card__footer">
+                <span class="card__price">R$ 42<small>,00</small></span>
+                <a class="card__link" href="#contato">Pedir <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <div class="card__media card__media--featured">
+              <span class="card__tag card__tag--accent">Mais vendido</span>
+              <img src="assets/photos/torra-media.jpg" alt="Grãos de café de torra média" width="1024" height="768" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Torra Média</h3>
+              <p class="card__text">Chocolate ao leite e castanhas. Equilíbrio que funciona em qualquer hora.</p>
+              <div class="card__footer">
+                <span class="card__price">R$ 45<small>,00</small></span>
+                <a class="card__link" href="#contato">Pedir <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <div class="card__media">
+              <span class="card__tag">Torra escura</span>
+              <img src="assets/photos/torra-escura.jpg" alt="Grãos de café de torra escura" width="2048" height="1536" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Torra Escura</h3>
+              <p class="card__text">Cacau amargo, corpo denso e retrogosto longo. Para quem gosta forte.</p>
+              <div class="card__footer">
+                <span class="card__price">R$ 48<small>,00</small></span>
+                <a class="card__link" href="#contato">Pedir <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about">
+        <div class="about__visual">
+          <img
+            class="about__photo"
+            src="assets/photos/sobre.jpg"
+            alt="Torrador artesanal com grãos de café recém-torrados"
+            width="1024"
+            height="768"
+          />
+          <figure class="about__quote">
+            <blockquote>
+              “Café bom não precisa de açúcar para ser lembrado.”
+            </blockquote>
+            <figcaption>— Dona Marlene, fundadora</figcaption>
+          </figure>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow">Desde 2016</p>
+          <h2 class="section__title" id="sobre-title">Uma torrefação pequena, com opinião</h2>
+          <p class="about__text">
+            Começamos com uma torra de 1 kg e um caderno de anotações. Hoje somos uma
+            equipe de seis pessoas que compra direto de doze produtores em Minas Gerais
+            e São Paulo, pagando acima do preço de mercado.
+          </p>
+          <p class="about__text">
+            Torramos em lotes de 5 kg, duas vezes por semana. Nada fica em estoque por
+            mais de dez dias — porque café velho não é café, é lembrança.
+          </p>
+
+          <ul class="about__list">
+            <li>Compra direta, sem intermediário</li>
+            <li>Torra em lotes pequenos</li>
+            <li>Embalagem compostável</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="depoimentos" aria-labelledby="depoimentos-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Quem já provou</p>
+            <h2 class="section__title" id="depoimentos-title">Gente que voltou</h2>
+          </div>
+        </div>
+
+        <ul class="testimonials">
+          <li class="testimonial">
+            <p class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</p>
+            <blockquote>Pedi na sexta e chegou no sábado de manhã. A torra média virou padrão aqui em casa.</blockquote>
+            <footer class="testimonial__author">
+              <span class="avatar" aria-hidden="true">RC</span>
+              <span>
+                <strong>Renata C.</strong>
+                <small>Belo Horizonte</small>
+              </span>
+            </footer>
+          </li>
+
+          <li class="testimonial">
+            <p class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</p>
+            <blockquote>Uso na cafeteria do escritório. O time inteiro notou a diferença na primeira semana.</blockquote>
+            <footer class="testimonial__author">
+              <span class="avatar" aria-hidden="true">JP</span>
+              <span>
+                <strong>João P.</strong>
+                <small>São Paulo</small>
+              </span>
+            </footer>
+          </li>
+
+          <li class="testimonial">
+            <p class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</p>
+            <blockquote>A embalagem compostável foi o que me convenceu a assinar. O café, obviamente, também.</blockquote>
+            <footer class="testimonial__author">
+              <span class="avatar" aria-hidden="true">MS</span>
+              <span>
+                <strong>Marina S.</strong>
+                <small>Curitiba</small>
+              </span>
+            </footer>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contato" aria-labelledby="contato-title">
+      <div class="container contact">
+        <div class="contact__info">
+          <p class="eyebrow">Vamos conversar</p>
+          <h2 class="section__title" id="contato-title">Fale com a Aurora</h2>
+          <p class="contact__text">
+            Dúvida sobre torra, pedido para escritório ou parceria com produtor?
+            Escreve pra gente — respondemos em até um dia útil.
+          </p>
+
+          <dl class="contact__details">
+            <div>
+              <dt>Endereço</dt>
+              <dd>Rua das Acácias, 214 · Tiradentes, MG</dd>
+            </div>
+            <div>
+              <dt>Horário</dt>
+              <dd>Ter a sáb · 8h às 18h</dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:oi@cafeaurora.com.br">oi@cafeaurora.com.br</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact__form-wrap">
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__group">
+              <label class="form__label" for="nome">Nome</label>
+              <input class="form__input" id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="nome-error" />
+              <span class="form__error" id="nome-error" role="alert"></span>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="email">E-mail</label>
+              <input class="form__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
+              <span class="form__error" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="mensagem">Mensagem</label>
+              <textarea class="form__input form__input--textarea" id="mensagem" name="mensagem" rows="5" required minlength="10" aria-describedby="mensagem-error"></textarea>
+              <span class="form__error" id="mensagem-error" role="alert"></span>
+            </div>
+
+            <button class="btn btn--primary form__submit" type="submit">Enviar mensagem</button>
+            <p class="form__note">Formulário demonstrativo — nenhuma mensagem é enviada de verdade.</p>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" hidden>
+            <span class="form-success__icon" aria-hidden="true">✓</span>
+            <h3>Mensagem registrada!</h3>
+            <p>Este é um formulário de demonstração: nenhum dado foi enviado.</p>
+            <button class="btn btn--ghost btn--sm" type="button" id="form-reset">Enviar outra mensagem</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#inicio">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <ellipse cx="16" cy="16" rx="10" ry="13" fill="#e3d3bd" transform="rotate(-24 16 16)" />
+            <path d="M16 6c-3 6-3 14 0 20" stroke="#221912" stroke-width="1.6" fill="none" stroke-linecap="round" />
+          </svg>
+          <span class="brand__name">Café Aurora</span>
+        </a>
+        <p>Torra artesanal de Minas Gerais.<br />Feito devagar, de propósito.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="#produtos">Cafés</a>
+        <a href="#sobre">Nossa história</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+        <div class="footer__note">
+          <p>
+            <strong>Café Aurora é uma marca fictícia.</strong> Este site foi criado
+            apenas para fins de portfólio — não há vendas reais.
+          </p>
+          <p>&copy; <span id="ano">2026</span> Café Aurora. Todos os direitos reservados.</p>
+        </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

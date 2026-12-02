@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Ambiente / segredos
+.env
+.env.local
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
