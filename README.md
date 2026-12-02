@@ -58,7 +58,7 @@ As imagens foram baixadas e recortadas via CSS (`object-fit`), sem alteração d
 ## Como rodar localmente
 
 ```bash
-git clone https://github.com/USER/cafe-aurora.git
+git clone https://github.com/szbradley9/cafe-aurora.git
 cd cafe-aurora
 # abra index.html no navegador
 # ou use a extensão Live Server no VS Code
@@ -87,7 +87,9 @@ cafe-aurora/
 
 ## Deploy
 
-🔗 [Ver online](LINK_DO_DEPLOY) *(preencher após publicar no Netlify)*
+🔗 **https://szbradley9.github.io/cafe-aurora/**
+
+Publicado no GitHub Pages, direto da branch `main`.
 
 ## Licença
 

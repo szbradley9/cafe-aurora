@@ -16,14 +16,19 @@ boas práticas 100, SEO 100.
 - [x] Fotografias com licença aberta (créditos no README)
 - [x] Capturas em `docs/` para o README
 
-## O que falta (só você pode fazer)
+## O que falta
 
-- [ ] Criar o repositório `cafe-aurora` no GitHub
-- [ ] `git init`, commit e push
-- [ ] Publicar no Netlify (arrastar a pasta ou conectar o repo)
-- [ ] Trocar `LINK_DO_DEPLOY` no README pelo link real
-- [ ] Adicionar topics no repositório: `html`, `css`, `javascript`, `responsive`, `landing-page`, `accessibility`
+- [x] Criar o repositório `cafe-aurora` no GitHub
+- [x] `git init`, commit e push
+- [x] Publicar (GitHub Pages)
+- [x] Trocar o link do deploy no README
+- [x] Adicionar topics no repositório
 - [ ] Colocar o link do deploy na bio do perfil
+- [ ] Colocar no LinkedIn
+
+## Publicado em
+
+https://szbradley9.github.io/cafe-aurora/
 
 ## Próximo projeto
 

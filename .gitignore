@@ -1,6 +1,9 @@
 # Dependências
 node_modules/
 
+# Build local
+*.zip
+
 # Ambiente / segredos
 .env
 .env.local
